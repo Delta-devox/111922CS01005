@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+  color: #2c3e50;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.app-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #34495e;
+  background: linear-gradient(90deg, #0077cc, #005fa3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h4 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.url-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.url-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.url-header h3 {
+  font-size: 1.5rem;
+  color: #0077cc;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+.url-header p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.url-card button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #0077cc, #005fa3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.url-card button:hover {
+  background: linear-gradient(135deg, #005fa3, #004080);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.url-card button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.click-details {
+  margin-top: 20px;
+  overflow-x: auto;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.click-details table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  min-width: 600px;
+}
+
+.click-details th,
+.click-details td {
+  border: 1px solid #e1e4e8;
+  padding: 12px;
+  text-align: left;
+}
+
+.click-details th {
+  background: #f0f4f8;
+  font-weight: 700;
+  color: #555;
+}
+
+.click-details tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.click-details tr:hover {
+  background: #eaf4fc;
+}
+
+.short-url {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0f4ff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.short-url p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.short-url a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.short-url a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h4 {
+    font-size: 1.3rem;
+  }
+
+  .url-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .click-details table {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h4 {
+    font-size: 1.2rem;
+  }
+
+  .url-header h3 {
+    font-size: 1.2rem;
+  }
+
+  .click-details table {
+    font-size: 0.85rem;
+  }
+}
